@@ -1,0 +1,367 @@
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&display=swap');
+/* Resetare de bază și Fonturi */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth; /* Animație fluidă la scroll */
+}
+
+body {
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    color: #222;
+    line-height: 1.6;
+    background-color: #fcfcfc;
+}
+
+/* Navigare (Header) */
+/* --- Navigare (Header) ACTUALIZAT --- */
+/* --- Bara Superioară Gri (Top Bar) --- */
+/* --- Bara Superioară Gri (Top Bar) --- */
+.top-bar {
+    background-color: #2b353e;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 8%;
+    font-size: 0.85rem;
+    font-family: Arial, sans-serif;
+    
+    /* Aici adăugăm rotunjirea colțurilor */
+    border-bottom-right-radius: 20px; /* Rotunjește colțul din dreapta-jos */
+    border-bottom-left-radius: 20px;  /* Rotunjește colțul din stânga-jos (pentru simetrie) */
+}
+}
+
+/* Setează iconițele la alb pur */
+.social-icons a {
+    color: #white !important; /* "!important" forțează browserul să le facă albe, ignorând orice altă setare */
+    text-decoration: none;
+    margin-right: 18px;
+    font-size: 2rem; /* Am mărit puțin iconițele ca să se vadă mai clar */
+    transition: opacity 0.3s ease;
+}
+
+/* Efect când pui mouse-ul pe ele (opțional) */
+.social-icons a:hover {
+    opacity: 0.7; /* Se fac puțin transparente la hover, în loc să își schimbe culoarea */
+}
+.social-icons a:hover {
+    color: #a0b2c6; /* O nuanță deschisă când pui mouse-ul pe iconițe */
+}
+
+.contact-info {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+/* Pe telefoane, așezăm elementele unul sub altul pentru a arăta bine */
+@media screen and (max-width: 768px) {
+    .top-bar {
+        flex-direction: column;
+        gap: 12px;
+        padding: 12px 5%;
+    }
+    .social-icons a {
+        margin: 0 12px;
+    }
+}
+
+header {
+    display: flex;
+    justify-content: space-between; /* Împinge numele la stânga și meniul la dreapta */
+    align-items: center;
+    padding: 20px 8%;
+    background-color: #fff;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 1px 10px rgba(0,0,0,0.05);
+}
+
+/* Stilul pentru numele din stânga */
+/* Stilul pentru numele din stânga (Scris de mână) */
+/* Stilul pentru numele din stânga (Caractere speciale) */
+.nume-stanga {
+    font-family: Arial, sans-serif; /* Lăsăm un font standard, caracterele speciale au deja designul lor */
+    font-size: 1.5rem; /* Am micșorat puțin, deoarece aceste simboluri sunt mai late */
+    font-weight: normal; 
+    text-decoration: none;
+    color: #000;
+}
+/* Sigla pe mijloc fix */
+/* Sigla centrată între Nume și Meniu */
+.logo-centru {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 10;
+    /* Am șters "position: absolute", "left: 50%" și "transform" */
+}
+.sigla-img {
+    height: 40px; /* Poți ajusta mărimea de aici, la fel ca înainte */
+    width: auto; 
+    max-width: 150px;
+    object-fit: contain;
+}
+
+/* Navigația în dreapta */
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    margin-left: 0; 
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #555;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    letter-spacing: 1.5px;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: #000;
+}
+
+/* Meniu de mobil (Burger) */
+.burger {
+    display: none;
+    cursor: pointer;
+    z-index: 20;
+}
+
+.burger div {
+    width: 25px;
+    height: 2px;
+    background-color: #000;
+    margin: 5px;
+    transition: all 0.3s ease;
+}.logo {
+    font-size: 1.2rem;
+    font-weight: bold;
+    text-decoration: none;
+    color: #000;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #555;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    letter-spacing: 1.5px;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: #000;
+}
+
+/* Meniu de mobil (Burger) */
+.burger {
+    display: none;
+    cursor: pointer;
+}
+
+.burger div {
+    width: 25px;
+    height: 2px;
+    background-color: #000;
+    margin: 5px;
+    transition: all 0.3s ease;
+}
+
+/* Secțiunea Hero */
+/* Secțiunea Hero (Fundal principal) */
+.hero {
+    height: 85vh;
+    /* Aici am pus numele fișierului tău în url('') */
+    background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('fundal.jpg') no-repeat center center/cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #fff;
+}
+
+.hero h1 {
+    font-size: 3.5rem;
+    font-weight: 300;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    font-weight: 300;
+    letter-spacing: 2px;
+}
+
+/* Stiluri generale pentru secțiuni */
+section {
+    padding: 80px 8%;
+}
+
+h2 {
+    text-align: center;
+    font-size: 2rem;
+    font-weight: 300;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    margin-bottom: 50px;
+    color: #111;
+}
+
+/* Grila Portofoliu */
+.gallery-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    grid-gap: 20px;
+}
+
+.gallery-item {
+    width: 100%;
+    height: 400px;
+    object-fit: cover; /* Face pozele să umple pătratul perfect fără să se deformeze */
+    border-radius: 2px;
+    transition: transform 0.4s ease, opacity 0.4s ease;
+    cursor: pointer;
+}
+
+.gallery-item:hover {
+    transform: scale(1.03);
+    opacity: 0.9;
+}
+
+/* Despre Mine & Contact */
+.about-content, .contact-content {
+    max-width: 700px;
+    margin: 0 auto;
+    text-align: center;
+    font-size: 1.1rem;
+    color: #555;
+}
+
+/* Formular Contact */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin-top: 30px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+    font-family: inherit;
+    font-size: 1rem;
+    background-color: #fafafa;
+}
+
+input:focus, textarea:focus {
+    outline: none;
+    border-color: #000;
+}
+
+button {
+    padding: 15px;
+    background-color: #000;
+    color: #fff;
+    border: none;
+    border-radius: 3px;
+    font-size: 1rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #333;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 40px 8%;
+    background-color: #fff;
+    border-top: 1px solid #eee;
+    color: #888;
+    font-size: 0.9rem;
+}
+
+/* Adaptare pentru Telefoane (Responsiveness) */
+@media screen and (max-width: 768px) {
+    .nav-links {
+        position: absolute;
+        right: 0px;
+        height: 92vh;
+        top: 8vh;
+        background-color: #fff;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+        transform: translateX(100%);
+        transition: transform 0.5s ease-in;
+        padding-top: 50px;
+        box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+    }
+
+    .nav-links li {
+        margin-bottom: 30px;
+    }
+
+    .nav-active {
+        transform: translateX(0%);
+    }
+
+    .burger {
+        display: block;
+    }
+
+    .hero h1 {
+        font-size: 2rem;
+    }
+
+    .gallery-item {
+        height: 300px;
+    }
+
+    /* Animație pentru butonul de meniu pe mobil */
+    .toggle .line1 { transform: rotate(-45deg) translate(-5px, 6px); }
+    .toggle .line2 { opacity: 0; }
+    .toggle .line3 { transform: rotate(45deg) translate(-5px, -6px); }
+}
+
+.sigla-img {
+    height: 40px; /* Aici controlezi mărimea. Dacă tot e mare, scade la 30px. Dacă e prea mică, urcă la 50px */
+    width: auto; 
+    max-width: 200px; /* Ne asigurăm că nu se lățește prea mult dacă ai o siglă lungă */
+    object-fit: contain; /* Păstrează proporțiile intacte, fără să o deformeze */
+}
+
+/* Adaugă asta în interiorul blocului @media screen and (max-width: 768px) */
+    .nume-stanga {
+        font-size: 0.9rem; /* Facem textul puțin mai mic pe telefon */
+    }

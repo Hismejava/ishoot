@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Numele Tău | Fotograf</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="top-bar">
+        <div class="social-icons">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-tiktok"></i></a>
+            <a href="#"><i class="fab fa-google"></i></a>
+            <a href="#"><i class="fab fa-pinterest-p"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+        </div>
+        <div class="contact-info">
+            <i class="fas fa-phone-alt"></i> 0786 116 002
+        </div>
+    </div>
+
+    <header>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#acasa">ACASA</a></li>
+                <li><a href="#nunta">NUNTA</a></li>
+                <li><a href="#botez">BOTEZ</a></li>
+                <li class="item-badge">
+                    <a href="#sedinte">SEDINTE FOTO</a>
+                    
+                </li>
+                
+                <li class="logo-desktop">
+                    <a href="#">
+                        <img src="sigla.png" alt="Siglă" class="sigla-img sigla-mare">
+                    </a>
+                </li>
+
+                <li><a href="#cununie">CUNUNIE CIVILA</a></li>
+                <li><a href="#recenzii">RECENZII</a></li>
+                <li><a href="#blog">BLOG</a></li>
+                <li><a href="#contact">CONTACT</a></li>
+            </ul>
+
+            <div class="burger">
+                <div class="line1"></div>
+                <div class="line2"></div>
+                <div class="line3"></div>
+            </div>
+        </nav>
+    </header>
+    <section id="acasa" class="hero">
+        <div class="hero-content">
+            <h1>Surprind ceea ce conteaza</h1>
+            <p>Fotografie de Nuntă, Botez, Peisaj si numai...</p>
+        </div>
+    </section>
+
+    <section id="portofoliu">
+        <h2>Portofoliu</h2>
+        <div class="gallery-container">
+            <img src="https://images.unsplash.com/photo-1511895426328-dc8714191300?w=600&q=80" alt="Fotografie Nunta 1" class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=600&q=80" alt="Fotografie Nunta 2" class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1532712938310-34cb3982ef74?w=600&q=80" alt="Fotografie Nunta 3" class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1520854221256-17451cc331bf?w=600&q=80" alt="Fotografie Nunta 4" class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1606800052052-a08af7148866?w=600&q=80" alt="Fotografie Portret 1" class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1523438885200-e635ba2c371e?w=600&q=80" alt="Fotografie Portret 2" class="gallery-item">
+        </div>
+    </section>
+
+    <section id="despre" class="about">
+        <h2>Despre Mine</h2>
+        <div class="about-content">
+            <p>Salut! Sunt Ionut, pentru mine, fotografia nu este doar o pasiune, ci arta de a opri timpul în loc. Fie că surprind emoția unică și energia unei nunți, puritatea unui botez sau grandoarea tăcută a unui peisaj natural, scopul meu este mereu același: să spun o poveste. Îmi place să vânez lumina perfectă și zâmbetele sincere, transformând clipele trecătoare în amintiri vizuale pe care să le păstrezi o viață.</p>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <h2>Hai să povestim</h2>
+        <div class="contact-content">
+            <form action="https://formspree.io/f/mqegdgar" method="POST">
+                <input type="text" name="nume" placeholder="Numele tău" required>
+                <input type="email" name="email" placeholder="Adresa de email" required>
+                <input type="text" name="data" placeholder="Data evenimentului (opțional)">
+                <textarea name="mesaj" rows="5" placeholder="Cu ce te pot ajuta?" required></textarea>
+                <button type="submit">Trimite Mesajul</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 @IshootRawmania. Toate drepturile rezervate.</p>
+    </footer>
+
+    <script>
+        const burger = document.querySelector('.burger');
+        const nav = document.querySelector('.nav-links');
+
+        burger.addEventListener('click', () => {
+            nav.classList.toggle('nav-active');
+            burger.classList.toggle('toggle');
+        });
+    </script>
+</body>
+</html>
